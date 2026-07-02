@@ -1,0 +1,166 @@
+player,team,goals
+Lionel Messi,Argentina,6
+Kylian Mbappé,France,6
+Harry Kane,England,5
+Erling Haaland,Norway,5
+Vinícius Júnior,Brazil,4
+Ousmane Dembélé,France,4
+Ismaïla Sarr,Senegal,4
+Matheus Cunha,Brazil,3
+Jonathan David,Canada,3
+Yoane Wissa,DR Congo,3
+Kai Havertz,Germany,3
+Deniz Undav,Germany,3
+Julián Quiñones,Mexico,3
+Ismael Saibari,Morocco,3
+Brian Brobbey,Netherlands,3
+Cody Gakpo,Netherlands,3
+Elijah Just,New Zealand,3
+Johan Manzambi,Switzerland,3
+Folarin Balogun,United States,3
+Riyad Mahrez,Algeria,2
+Marko Arnautović,Austria,2
+Romelu Lukaku,Belgium,2
+Youri Tielemans,Belgium,2
+Leandro Trossard,Belgium,2
+Ermin Mahmić,Bosnia and Herzegovina,2
+Cyle Larin,Canada,2
+Daniel Muñoz,Colombia,2
+Jude Bellingham,England,2
+Bradley Barcola,France,2
+Ramin Rezaeian,Iran,2
+Amad Diallo,Ivory Coast,2
+Nicolas Pépé,Ivory Coast,2
+Daichi Kamada,Japan,2
+Ayase Ueda,Japan,2
+Raúl Jiménez,Mexico,2
+Crysencio Summerville,Netherlands,2
+Cristiano Ronaldo,Portugal,2
+Habib Diarra,Senegal,2
+Pape Gueye,Senegal,2
+Mikel Oyarzabal,Spain,2
+Yasin Ayari,Sweden,2
+Anthony Elanga,Sweden,2
+Rubén Vargas,Switzerland,2
+Maximiliano Araújo,Uruguay,2
+Rafik Belghali,Algeria,1
+Nadhir Benbouali,Algeria,1
+Amine Gouiri,Algeria,1
+Giovani Lo Celso,Argentina,1
+Lautaro Martínez,Argentina,1
+Nestory Irankunda,Australia,1
+Connor Metcalfe,Australia,1
+Saša Kalajdžić,Austria,1
+Marcel Sabitzer,Austria,1
+Romano Schmid,Austria,1
+Kevin De Bruyne,Belgium,1
+Alexis Saelemaekers,Belgium,1
+Kerim Alajbegović,Bosnia and Herzegovina,1
+Jovo Lukić,Bosnia and Herzegovina,1
+Casemiro,Brazil,1
+Gabriel Martinelli,Brazil,1
+Promise David,Canada,1
+Stephen Eustáquio,Canada,1
+Nathan Saliba,Canada,1
+Kevin Pina,Cape Verde,1
+Hélio Varela,Cape Verde,1
+Jaminton Campaz,Colombia,1
+Luis Díaz,Colombia,1
+Martin Baturina,Croatia,1
+Ante Budimir,Croatia,1
+Petar Musa,Croatia,1
+Petar Sučić,Croatia,1
+Nikola Vlašić,Croatia,1
+Livano Comenencia,Curaçao,1
+Ladislav Krejčí,Czech Republic,1
+Michal Sadílek,Czech Republic,1
+Brian Cipenga,DR Congo,1
+Fiston Mayele,DR Congo,1
+Nilson Angulo,Ecuador,1
+Gonzalo Plata,Ecuador,1
+Emam Ashour,Egypt,1
+Mahmoud Saber,Egypt,1
+Mohamed Salah,Egypt,1
+Trézéguet,Egypt,1
+Mostafa Ziko,Egypt,1
+Marcus Rashford,England,1
+Désiré Doué,France,1
+Nathaniel Brown,Germany,1
+Jamal Musiala,Germany,1
+Felix Nmecha,Germany,1
+Leroy Sané,Germany,1
+Nico Schlotterbeck,Germany,1
+Derrick Luckassen,Ghana,1
+Caleb Yirenkyi,Ghana,1
+Wilson Isidor,Haiti,1
+Mohammad Mohebi,Iran,1
+Aymen Hussein,Iraq,1
+Franck Kessié,Ivory Coast,1
+Junya Itō,Japan,1
+Daizen Maeda,Japan,1
+Keito Nakamura,Japan,1
+Kaishū Sano,Japan,1
+Ali Olwan,Jordan,1
+Nizar Al-Rashdan,Jordan,1
+Musa Al-Taamari,Jordan,1
+Mateo Chávez,Mexico,1
+Álvaro Fidalgo,Mexico,1
+Luis Romo,Mexico,1
+Issa Diop,Morocco,1
+Achraf Hakimi,Morocco,1
+Soufiane Rahimi,Morocco,1
+Gessime Yassine,Morocco,1
+Virgil van Dijk,Netherlands,1
+Jan Paul van Hecke,Netherlands,1
+Finn Surman,New Zealand,1
+Thelo Aasgaard,Norway,1
+Antonio Nusa,Norway,1
+Leo Østigård,Norway,1
+Marcus Holmgren Pedersen,Norway,1
+Julio Enciso,Paraguay,1
+Matías Galarza,Paraguay,1
+Maurício,Paraguay,1
+Rafael Leão,Portugal,1
+Nuno Mendes,Portugal,1
+João Neves,Portugal,1
+Hassan Al-Haydos,Qatar,1
+Abdulelah Al-Amri,Saudi Arabia,1
+John McGinn,Scotland,1
+Ibrahim Mbaye,Senegal,1
+Iliman Ndiaye,Senegal,1
+Thapelo Maseko,South Africa,1
+Teboho Mokoena,South Africa,1
+Hwang In-beom,South Korea,1
+Oh Hyeon-gyu,South Korea,1
+Álex Baena,Spain,1
+Lamine Yamal,Spain,1
+Viktor Gyökeres,Sweden,1
+Alexander Isak,Sweden,1
+Mattias Svanberg,Sweden,1
+Breel Embolo,Switzerland,1
+Granit Xhaka,Switzerland,1
+Hazem Mastouri,Tunisia,1
+Omar Rekik,Tunisia,1
+Kaan Ayhan,Turkey,1
+Arda Güler,Turkey,1
+Barış Alper Yılmaz,Turkey,1
+Sebastian Berhalter,United States,1
+Alex Freeman,United States,1
+Giovanni Reyna,United States,1
+Malik Tillman,United States,1
+Auston Trusty,United States,1
+Agustín Canobbio,Uruguay,1
+Abbosbek Fayzullaev,Uzbekistan,1
+Eldor Shomurodov,Uzbekistan,1
+Cameron Burgess,Australia,1
+Mohamed Hany,Egypt,1
+Aymen Hussein,Iraq,1
+Yazan Al-Arab,Jordan,1
+Yassine Bounou,Morocco,1
+Damián Bobadilla,Paraguay,1
+Mahmud Abunada,Qatar,1
+Mohamed Manai,Qatar,1
+Hassan Al-Tambakti,Saudi Arabia,1
+Miro Muheim,Switzerland,1
+Ellyes Skhiri,Tunisia,1
+Abduvohid Nematov,Uzbekistan,1

@@ -1,0 +1,38 @@
+{
+  "n_training_rows": 928,
+  "best_model": "xgboost",
+  "logistic_regression": {
+    "accuracy": 0.5312583551293228,
+    "log_loss": 0.9860448803593451,
+    "f1_macro": 0.3184240381634714
+  },
+  "xgboost": {
+    "accuracy": 0.5280557977332171,
+    "log_loss": 0.9850694298744201,
+    "f1_macro": 0.3047633648782978
+  },
+  "xgboost_best_params": {
+    "n_estimators": 267,
+    "max_depth": 2,
+    "learning_rate": 0.014153412101154282,
+    "subsample": 0.7047223822212471,
+    "colsample_bytree": 0.7338437958451489,
+    "reg_lambda": 0.05290387226313181,
+    "reg_alpha": 0.3345129826562554,
+    "min_child_weight": 9
+  },
+  "shap_feature_importance": {
+    "home_ranking": 0.0,
+    "away_ranking": 0.0,
+    "home_form": 0.05356265977025032,
+    "away_form": 0.04604675993323326,
+    "home_avg_goals_scored": 0.12368952482938766,
+    "away_avg_goals_scored": 0.058485135436058044,
+    "home_avg_goals_conceded": 0.023732410743832588,
+    "away_avg_goals_conceded": 0.06873313337564468,
+    "home_xg_avg": 0.0,
+    "away_xg_avg": 0.0,
+    "ranking_diff": 0.0,
+    "is_knockout": 0.03664395585656166
+  }
+}

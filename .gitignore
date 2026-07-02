@@ -1,0 +1,53 @@
+# Data — the raw/processed files currently in this repo are small, real,
+# already-scraped data (not a giant Kaggle dump) and are committed on purpose
+# so the deployed app has something to show without Kaggle credentials.
+# This still blocks *future* large downloads from being committed by accident.
+data/raw/*
+!data/raw/fifa_world_cup_2026/
+!data/raw/fifa_world_cup_2026/*.csv
+!data/raw/fifa_world_cup_history/
+!data/raw/fifa_world_cup_history/*.csv
+
+# Models — predictor.joblib here is small (~700KB) and needed for the
+# deployed app (Streamlit Cloud doesn't run scripts/train_model.py), so it's
+# committed too. Re-add a blanket ignore if the model ever grows large.
+
+# Env / secrets
+.env
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+
+# Claude Code runtime state
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# Optuna
+*.db
+optuna_studies/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
