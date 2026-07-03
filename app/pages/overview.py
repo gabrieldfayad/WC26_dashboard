@@ -14,16 +14,21 @@ if str(ROOT_DIR) not in sys.path:
 
 from app.components.charts import make_bar_chart, make_heatmap_goals, make_scatter_xg
 from app.components.data import compute_team_summary, load_events, load_matches, load_players
-from app.components.style import render_bracket_simulator, render_stat_cards, section_title, team_label
+from app.components.style import (
+    hero_header,
+    render_bracket_simulator,
+    render_stat_cards,
+    section_title,
+    team_label,
+)
 from scripts.utils import find_col
-
-st.title("🏠 Visão Geral — Copa do Mundo FIFA 2026")
 
 matches = load_matches()
 events = load_events()
 players = load_players()
 
 if matches is None:
+    hero_header("🏆 Copa do Mundo FIFA 2026", "Painel analítico do torneio")
     st.info("Assim que os dados de partidas estiverem disponíveis, o resumo do torneio aparecerá aqui.")
     st.stop()
 
@@ -39,6 +44,12 @@ if home_score_col and away_score_col:
 else:
     played = matches.iloc[0:0]
     total_goals, avg_goals, biggest_win = 0, 0.0, 0
+
+hero_header(
+    "🏆 Copa do Mundo FIFA 2026",
+    "Painel analítico do torneio — gols, artilharia, classificação e chaveamento em tempo real.",
+    pill=f"⚽ {len(played)} de {len(matches)} partidas disputadas",
+)
 
 has_card_data = False
 total_cards = 0
@@ -165,6 +176,8 @@ if group_col and home_score_col and away_score_col:
             .sort_values(["group", "pontos", "sg"], ascending=[True, False, False])
         )
         table["Seleção"] = table["team"].map(team_label)
+        for num_col in ("pontos", "gp", "gc", "sg"):
+            table[num_col] = table[num_col].astype(int)
         table = table.rename(
             columns={"pontos": "Pts", "gp": "GP", "gc": "GC", "sg": "SG"}
         )
@@ -191,6 +204,13 @@ if group_col and home_score_col and away_score_col:
                         group_df.style.apply(_highlight_qualified, axis=1),
                         width="stretch",
                         hide_index=True,
+                        column_config={
+                            "Seleção": st.column_config.TextColumn(width="medium"),
+                            "Pts": st.column_config.NumberColumn(width="small"),
+                            "GP": st.column_config.NumberColumn(width="small"),
+                            "GC": st.column_config.NumberColumn(width="small"),
+                            "SG": st.column_config.NumberColumn(width="small"),
+                        },
                     )
 else:
     st.info("Dados de grupo/resultado ainda não disponíveis para montar a classificação.")

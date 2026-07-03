@@ -1,113 +1,113 @@
 match_id,team,player,minute,event_type
 1,Mexico,Quiñones,9,Goal
 1,Mexico,Jiménez,67,Goal
-2,Czech Republic,Krejčí,59,Goal
 2,South Korea,Hwang In-beom,67,Goal
 2,South Korea,Oh Hyeon-gyu,80,Goal
-3,Bosnia and Herzegovina,Lukić,21,Goal
+2,Czech Republic,Krejčí,59,Goal
 3,Canada,Larin,78,Goal
+3,Bosnia and Herzegovina,Lukić,21,Goal
 4,United States,Bobadilla,7,Goal
 4,United States,Balogun,31,Goal
-4,United States,Balogun,45+5,Goal
+4,United States,Balogun,45,Goal
+4,United States,Reyna,90,Goal
 4,Paraguay,Maurício,73,Goal
-4,United States,Reyna,90+8,Goal
-5,Switzerland,Embolo,17,Goal
-5,Qatar,Muheim,90+4,Goal
-6,Morocco,Saibari,21,Goal
+5,Australia,Irankunda,27,Goal
+5,Australia,Metcalfe,75,Goal
 6,Brazil,Vinícius,32,Goal
+6,Morocco,Saibari,21,Goal
 7,Scotland,McGinn,28,Goal
-8,Australia,Irankunda,27,Goal
-8,Australia,Metcalfe,75,Goal
+8,Qatar,Muheim,90,Goal
+8,Switzerland,Embolo,17,Goal
 9,Germany,Nmecha,6,Goal
-9,Curacao,Comenencia,21,Goal
 9,Germany,Schlotterbeck,38,Goal
-9,Germany,Havertz,45+5,Goal
+9,Germany,Havertz,45,Goal
+9,Germany,Havertz,88,Goal
 9,Germany,Musiala,47,Goal
 9,Germany,Brown,68,Goal
 9,Germany,Undav,78,Goal
-9,Germany,Havertz,88,Goal
+9,Curacao,Comenencia,21,Goal
 10,Ivory Coast,Diallo,90,Goal
 11,Netherlands,Van Dijk,51,Goal
-11,Japan,Nakamura,57,Goal
 11,Netherlands,Summerville,64,Goal
+11,Japan,Nakamura,57,Goal
 11,Japan,Kamada,88,Goal
 12,Sweden,Ayari,7,Goal
+12,Sweden,Ayari,90,Goal
 12,Sweden,Isak,30,Goal
-12,Tunisia,Rekik,43,Goal
 12,Sweden,Gyökeres,59,Goal
 12,Sweden,Svanberg,84,Goal
-12,Sweden,Ayari,90+6,Goal
-13,Egypt,Ashour,19,Goal
+12,Tunisia,Rekik,43,Goal
 13,Belgium,Hany,66,Goal
-14,New Zealand,Just,7,Goal
+13,Egypt,Ashour,19,Goal
 14,Iran,Rezaeian,32,Goal
-14,New Zealand,Just,54,Goal
 14,Iran,Mohebi,64,Goal
-16,Saudi Arabia,Al-Amri,41,Goal
-16,Uruguay,M. Araújo,80,Goal
-17,France,Mbappé,66,Goal
-17,France,Barcola,82,Goal
-17,Senegal,Mbaye,90+5,Goal
-17,France,Mbappé,90+6,Goal
-18,Norway,Haaland,29,Goal
-18,Iraq,Hussein,39,Goal
-18,Norway,Haaland,43,Goal
-18,Norway,Østigård,76,Goal
-18,Norway,Hussein,90+6,Goal
-19,Argentina,Messi,17,Goal
-19,Argentina,Messi,60,Goal
-19,Argentina,Messi,76,Goal
-20,Austria,Schmid,20,Goal
-20,Jordan,Olwan,50,Goal
-20,Austria,Al-Arab,76,Goal
-20,Austria,Arnautović,90+12,Goal
-21,Portugal,J. Neves,6,Goal
-21,DR Congo,Wissa,45+5,Goal
-22,Colombia,Muñoz,40,Goal
-22,Uzbekistan,Fayzullaev,60,Goal
-22,Colombia,Díaz,65,Goal
-22,Colombia,Campaz,90+9,Goal
-23,England,Kane,12,Goal
-23,Croatia,Baturina,36,Goal
-23,England,Kane,42,Goal
-23,Croatia,Musa,45+5,Goal
-23,England,Bellingham,47,Goal
-23,England,Rashford,85,Goal
-24,Ghana,Yirenkyi,90+5,Goal
-25,Czech Republic,Sadílek,6,Goal
-25,South Africa,Mokoena,83,Goal
-26,Mexico,Romo,50,Goal
-27,Switzerland,Manzambi,74,Goal
-27,Switzerland,Vargas,84,Goal
-27,Switzerland,Manzambi,90,Goal
-27,Bosnia and Herzegovina,Mahmić,90+3,Goal
-27,Switzerland,Xhaka,90+7,Goal
-28,Canada,Larin,16,Goal
-28,Canada,J. David,29,Goal
-28,Canada,J. David,45+3,Goal
-28,Canada,Saliba,64,Goal
-28,Canada,Manai,75,Goal
-28,Canada,J. David,90+2,Goal
-29,Morocco,Saibari,2,Goal
-30,Brazil,Cunha,23,Goal
-30,Brazil,Cunha,36,Goal
-30,Brazil,Vinícius,45+3,Goal
-31,United States,Burgess,11,Goal
-31,United States,Freeman,43,Goal
-32,Paraguay,Galarza,2,Goal
-33,Ivory Coast,Kessié,30,Goal
-33,Germany,Undav,68,Goal
-33,Germany,Undav,90+4,Goal
+14,New Zealand,Just,7,Goal
+14,New Zealand,Just,54,Goal
+15,Saudi Arabia,Al-Amri,41,Goal
+15,Uruguay,M. Araújo,80,Goal
+17,Argentina,Messi,17,Goal
+17,Argentina,Messi,60,Goal
+17,Argentina,Messi,76,Goal
+18,Austria,Schmid,20,Goal
+18,Austria,Al-Arab,76,Goal
+18,Austria,Arnautović,90,Goal
+18,Jordan,Olwan,50,Goal
+19,France,Mbappé,66,Goal
+19,France,Mbappé,90,Goal
+19,France,Barcola,82,Goal
+19,Senegal,Mbaye,90,Goal
+20,Iraq,Hussein,39,Goal
+20,Norway,Haaland,29,Goal
+20,Norway,Haaland,43,Goal
+20,Norway,Østigård,76,Goal
+20,Norway,Hussein,90,Goal
+21,England,Kane,12,Goal
+21,England,Kane,42,Goal
+21,England,Bellingham,47,Goal
+21,England,Rashford,85,Goal
+21,Croatia,Baturina,36,Goal
+21,Croatia,Musa,45,Goal
+22,Ghana,Yirenkyi,90,Goal
+23,Portugal,J. Neves,6,Goal
+23,DR Congo,Wissa,45,Goal
+24,Uzbekistan,Fayzullaev,60,Goal
+24,Colombia,Muñoz,40,Goal
+24,Colombia,Díaz,65,Goal
+24,Colombia,Campaz,90,Goal
+25,Canada,Larin,16,Goal
+25,Canada,J. David,29,Goal
+25,Canada,J. David,45,Goal
+25,Canada,J. David,90,Goal
+25,Canada,Saliba,64,Goal
+25,Canada,Manai,75,Goal
+26,Czech Republic,Sadílek,6,Goal
+26,South Africa,Mokoena,83,Goal
+27,Mexico,Romo,50,Goal
+28,Switzerland,Manzambi,74,Goal
+28,Switzerland,Manzambi,90,Goal
+28,Switzerland,Vargas,84,Goal
+28,Switzerland,Xhaka,90,Goal
+28,Bosnia and Herzegovina,Mahmić,90,Goal
+29,Brazil,Cunha,23,Goal
+29,Brazil,Cunha,36,Goal
+29,Brazil,Vinícius,45,Goal
+30,Morocco,Saibari,2,Goal
+31,Paraguay,Galarza,2,Goal
+32,United States,Burgess,11,Goal
+32,United States,Freeman,43,Goal
+34,Germany,Undav,68,Goal
+34,Germany,Undav,90,Goal
+34,Ivory Coast,Kessié,30,Goal
 35,Netherlands,Brobbey,5,Goal
 35,Netherlands,Brobbey,17,Goal
 35,Netherlands,Gakpo,47,Goal
 35,Netherlands,Gakpo,54,Goal
-35,Sweden,Elanga,59,Goal
 35,Netherlands,Summerville,89,Goal
+35,Sweden,Elanga,59,Goal
 36,Japan,Kamada,4,Goal
 36,Japan,Ueda,31,Goal
-36,Japan,J. Itō,69,Goal
 36,Japan,Ueda,83,Goal
+36,Japan,J. Itō,69,Goal
 38,New Zealand,Surman,15,Goal
 38,Egypt,Ziko,58,Goal
 38,Egypt,Salah,67,Goal
@@ -116,127 +116,135 @@ match_id,team,player,minute,event_type
 39,Spain,Oyarzabal,21,Goal
 39,Spain,Oyarzabal,24,Goal
 39,Spain,Al-Tambakti,49,Goal
-40,Cape Verde,K. Pina,21,Goal
 40,Uruguay,M. Araújo,44,Goal
-40,Uruguay,Canobbio,45+6,Goal
+40,Uruguay,Canobbio,45,Goal
+40,Cape Verde,K. Pina,21,Goal
 40,Cape Verde,Varela,61,Goal
-41,France,Mbappé,14,Goal
-41,France,Mbappé,54,Goal
-41,France,Dembélé,66,Goal
-42,Norway,Pedersen,43,Goal
-42,Norway,Haaland,48,Goal
-42,Senegal,I. Sarr,53,Goal
-42,Norway,Haaland,58,Goal
-42,Senegal,I. Sarr,90+3,Goal
-43,Argentina,Messi,38,Goal
-43,Argentina,Messi,90+5,Goal
-44,Jordan,Al-Rashdan,36,Goal
-44,Algeria,Benbouali,69,Goal
-44,Algeria,Gouiri,82,Goal
-45,Portugal,Ronaldo,6,Goal
-45,Portugal,Mendes,17,Goal
-45,Portugal,Ronaldo,39,Goal
-45,Portugal,Nematov,60,Goal
-45,Portugal,Leão,87,Goal
-46,Colombia,Muñoz,76,Goal
-48,Croatia,Budimir,54,Goal
-49,Mexico,M. Chávez,55,Goal
-49,Mexico,Quiñones,61,Goal
-49,Mexico,Fidalgo,90+4,Goal
-50,South Africa,Maseko,63,Goal
-51,Switzerland,Vargas,46,Goal
-51,Switzerland,Manzambi,57,Goal
-51,Canada,P. David,76,Goal
-52,Bosnia and Herzegovina,Alajbegović,29,Goal
-52,Bosnia and Herzegovina,Abunada,34,Goal
-52,Qatar,Al-Haydos,42,Goal
-52,Bosnia and Herzegovina,Mahmić,80,Goal
-53,Brazil,Vinícius,7,Goal
-53,Brazil,Vinícius,45+3,Goal
-53,Brazil,Cunha,60,Goal
-54,Haiti,Bounou,10,Goal
-54,Morocco,Hakimi,39,Goal
-54,Haiti,Isidor,43,Goal
-54,Morocco,Saibari,45+1,Goal
-54,Morocco,Rahimi,78,Goal
-54,Morocco,Yassine,89,Goal
-55,United States,Trusty,3,Goal
-55,Turkey,Güler,10,Goal
-55,Turkey,Yılmaz,31,Goal
-55,United States,Berhalter,49,Goal
-55,Turkey,Ayhan,90+8,Goal
-57,Ivory Coast,Pépé,7,Goal
-57,Ivory Coast,Pépé,64,Goal
-58,Germany,Sané,2,Goal
-58,Ecuador,Angulo,9,Goal
-58,Ecuador,Plata,77,Goal
-59,Japan,Maeda,56,Goal
-59,Sweden,Elanga,62,Goal
-60,Netherlands,Skhiri,3,Goal
-60,Netherlands,Brobbey,7,Goal
-60,Tunisia,Mastouri,54,Goal
-60,Netherlands,Van Hecke,62,Goal
-61,Egypt,Saber,5,Goal
-61,Iran,Rezaeian,14,Goal
-62,Belgium,Trossard,28,Goal
-62,Belgium,Trossard,50,Goal
-62,Belgium,De Bruyne,66,Goal
-62,New Zealand,Just,84,Goal
-62,Belgium,Lukaku,86,Goal
-62,Belgium,Saelemaekers,90+4,Goal
-64,Spain,Baena,42,Goal
-65,France,Dembélé,7,Goal
-65,France,Dembélé,20,Goal
-65,Norway,Aasgaard,21,Goal
-65,France,Dembélé,32,Goal
-65,France,Doué,90+4,Goal
-66,Senegal,Diarra,4,Goal
-66,Senegal,I. Sarr,56,Goal
-66,Senegal,P. Gueye,59,Goal
-66,Senegal,P. Gueye,71,Goal
-66,Senegal,I. Ndiaye,82,Goal
-67,Austria,Arnautović,28,Goal
+41,Argentina,Messi,38,Goal
+41,Argentina,Messi,90,Goal
+42,France,Mbappé,14,Goal
+42,France,Mbappé,54,Goal
+42,France,Dembélé,66,Goal
+43,Jordan,Al-Rashdan,36,Goal
+43,Algeria,Benbouali,69,Goal
+43,Algeria,Gouiri,82,Goal
+44,Norway,Pedersen,43,Goal
+44,Norway,Haaland,48,Goal
+44,Norway,Haaland,58,Goal
+44,Senegal,I. Sarr,53,Goal
+44,Senegal,I. Sarr,90,Goal
+45,Colombia,Muñoz,76,Goal
+47,Croatia,Budimir,54,Goal
+48,Portugal,Ronaldo,6,Goal
+48,Portugal,Ronaldo,39,Goal
+48,Portugal,Mendes,17,Goal
+48,Portugal,Nematov,60,Goal
+48,Portugal,Leão,87,Goal
+49,Bosnia and Herzegovina,Alajbegović,29,Goal
+49,Bosnia and Herzegovina,Abunada,34,Goal
+49,Bosnia and Herzegovina,Mahmić,80,Goal
+49,Qatar,Al-Haydos,42,Goal
+50,Mexico,M. Chávez,55,Goal
+50,Mexico,Quiñones,61,Goal
+50,Mexico,Fidalgo,90,Goal
+51,Morocco,Hakimi,39,Goal
+51,Morocco,Saibari,45,Goal
+51,Morocco,Rahimi,78,Goal
+51,Morocco,Yassine,89,Goal
+51,Haiti,Bounou,10,Goal
+51,Haiti,Isidor,43,Goal
+52,Brazil,Vinícius,7,Goal
+52,Brazil,Vinícius,45,Goal
+52,Brazil,Cunha,60,Goal
+53,South Africa,Maseko,63,Goal
+54,Switzerland,Vargas,46,Goal
+54,Switzerland,Manzambi,57,Goal
+54,Canada,P. David,76,Goal
+55,Ivory Coast,Pépé,7,Goal
+55,Ivory Coast,Pépé,64,Goal
+56,Ecuador,Angulo,9,Goal
+56,Ecuador,Plata,77,Goal
+56,Germany,Sané,2,Goal
+57,Japan,Maeda,56,Goal
+57,Sweden,Elanga,62,Goal
+59,Tunisia,Mastouri,54,Goal
+59,Netherlands,Skhiri,3,Goal
+59,Netherlands,Brobbey,7,Goal
+59,Netherlands,Van Hecke,62,Goal
+60,Turkey,Güler,10,Goal
+60,Turkey,Yılmaz,31,Goal
+60,Turkey,Ayhan,90,Goal
+60,United States,Trusty,3,Goal
+60,United States,Berhalter,49,Goal
+62,Egypt,Saber,5,Goal
+62,Iran,Rezaeian,14,Goal
+63,New Zealand,Just,84,Goal
+63,Belgium,Trossard,28,Goal
+63,Belgium,Trossard,50,Goal
+63,Belgium,De Bruyne,66,Goal
+63,Belgium,Lukaku,86,Goal
+63,Belgium,Saelemaekers,90,Goal
+64,Norway,Aasgaard,21,Goal
+64,France,Dembélé,7,Goal
+64,France,Dembélé,20,Goal
+64,France,Dembélé,32,Goal
+64,France,Doué,90,Goal
+65,Senegal,Diarra,4,Goal
+65,Senegal,I. Sarr,56,Goal
+65,Senegal,P. Gueye,59,Goal
+65,Senegal,P. Gueye,71,Goal
+65,Senegal,I. Ndiaye,82,Goal
+66,Spain,Baena,42,Goal
 67,Algeria,Belghali,45,Goal
-67,Austria,Sabitzer,55,Goal
 67,Algeria,Mahrez,60,Goal
-67,Algeria,Mahrez,90+3,Goal
-67,Austria,Kalajdžić,90+6,Goal
-68,Argentina,Lo Celso,19,Goal
-68,Argentina,La. Martínez,31,Goal
-68,Jordan,Al-Taamari,55,Goal
-68,Argentina,Messi,80,Goal
-70,Uzbekistan,Shomurodov,10,Goal
+67,Algeria,Mahrez,90,Goal
+67,Austria,Arnautović,28,Goal
+67,Austria,Sabitzer,55,Goal
+67,Austria,Kalajdžić,90,Goal
+69,Croatia,P. Sučić,31,Goal
+69,Croatia,Vlašić,83,Goal
+69,Ghana,Luckassen,73,Goal
 70,DR Congo,Wissa,68,Goal
+70,DR Congo,Wissa,90,Goal
 70,DR Congo,Mayele,78,Goal
-70,DR Congo,Wissa,90+1,Goal
-71,England,Bellingham,62,Goal
-71,England,Kane,67,Goal
-72,Croatia,P. Sučić,31,Goal
-72,Ghana,Luckassen,73,Goal
-72,Croatia,Vlašić,83,Goal
-73,Canada,Eustáquio,90+2,Goal
-74,Japan,Sano,29,Goal
+70,Uzbekistan,Shomurodov,10,Goal
+71,Jordan,Al-Taamari,55,Goal
+71,Argentina,Lo Celso,19,Goal
+71,Argentina,La. Martínez,31,Goal
+71,Argentina,Messi,80,Goal
+72,England,Bellingham,62,Goal
+72,England,Kane,67,Goal
+73,Canada,Eustáquio,90,Goal
 74,Brazil,Casemiro,56,Goal
-74,Brazil,Martinelli,90+5,Goal
-75,Paraguay,Enciso,42,Goal
+74,Brazil,Martinelli,90,Goal
+74,Japan,Sano,29,Goal
 75,Germany,Havertz,54,Goal
+75,Paraguay,Enciso,42,Goal
 76,Netherlands,Gakpo,72,Goal
-76,Morocco,Diop,90+1,Goal
-77,Norway,Nusa,39,Goal
+76,Morocco,Diop,90,Goal
 77,Ivory Coast,Diallo,74,Goal
+77,Norway,Nusa,39,Goal
 77,Norway,Haaland,86,Goal
 78,France,Mbappé,45,Goal
-78,France,Barcola,53,Goal
 78,France,Mbappé,74,Goal
+78,France,Barcola,53,Goal
 79,Mexico,Quiñones,22,Goal
 79,Mexico,Jiménez,31,Goal
-80,DR Congo,Cipenga,7,Goal
 80,England,Kane,75,Goal
 80,England,Kane,86,Goal
-81,Senegal,Diarra,25,Goal
-81,Senegal,I. Sarr,51,Goal
+80,DR Congo,Cipenga,7,Goal
 81,Belgium,Lukaku,86,Goal
 81,Belgium,Tielemans,89,Goal
-81,Belgium,Tielemans,120+5,Goal
+81,Belgium,Tielemans,120,Goal
+81,Senegal,Diarra,25,Goal
+81,Senegal,I. Sarr,51,Goal
 82,United States,Balogun,45,Goal
 82,United States,Tillman,82,Goal
+83,Spain,Oyarzabal,36,Goal
+83,Spain,Oyarzabal,89,Goal
+83,Spain,Porro,66,Goal
+84,Portugal,Ronaldo,68,Goal
+84,Portugal,Ramos,90,Goal
+84,Croatia,Perišić,53,Goal
+85,Switzerland,Embolo,10,Goal
+85,Switzerland,Ndoye,46,Goal

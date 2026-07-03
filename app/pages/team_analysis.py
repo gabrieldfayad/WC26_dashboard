@@ -15,10 +15,13 @@ if str(ROOT_DIR) not in sys.path:
 
 from app.components.charts import make_radar
 from app.components.data import compute_team_summary, load_events, load_matches, load_players
-from app.components.style import flag_emoji, section_title, team_label
+from app.components.style import flag_emoji, hero_header, section_title, team_label
 from scripts.utils import find_col
 
-st.title("🌎 Análise por Seleção")
+hero_header(
+    "🌎 Análise por Seleção",
+    "Perfil de desempenho, campanha e elenco de cada uma das 48 seleções.",
+)
 
 matches = load_matches()
 events = load_events()

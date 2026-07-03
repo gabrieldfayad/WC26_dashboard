@@ -13,9 +13,9 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 # Chart chrome matched to .streamlit/config.toml's dark theme.
-_SURFACE = "#123524"
+_SURFACE = "#10281c"
 _INK_PRIMARY = "#F5F1E6"
-_INK_MUTED = "#a9a89c"
+_INK_MUTED = "#a9c9b3"
 _GRIDLINE = "#1f4030"
 
 # Fixed-order categorical palette, colorblind-validated against the dark surface.

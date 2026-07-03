@@ -143,6 +143,27 @@ python scripts/train_model.py     # treina, tuna e serializa o preditor
 `train_model.py` roda 100 trials de Optuna por padrão — use `--trials 20` para
 uma iteração mais rápida durante desenvolvimento.
 
+### 4. Manter os dados atualizados (um comando)
+
+Com a Copa em andamento, atualize os dados do torneio (partidas, placares,
+artilheiros e eventos de gol) direto da Wikipedia com **um único comando** —
+sem precisar de credenciais do Kaggle:
+
+```bash
+make update            # raspa os dados novos + roda o preprocess
+# ou, equivalente:
+python scripts/update_data.py
+
+make update-retrain    # idem, e ainda re-treina o modelo com os dados novos
+```
+
+O `scripts/update_data.py` lê o wikitext estruturado dos artigos da Copa 2026
+na Wikipedia, reescreve os CSVs em `data/raw/fifa_world_cup_2026/` e regenera
+os `.parquet` processados. Partidas ainda não disputadas ficam com placar em
+branco (nunca são inventadas) e estatísticas sem fonte confiável são omitidas
+em vez de estimadas. Depois é só recarregar o app (ou, no Streamlit Cloud,
+dar `git commit`/`push` dos dados atualizados).
+
 ## Rodando localmente
 
 ```bash

@@ -19,7 +19,7 @@ st.set_page_config(
     layout="wide",
     page_title="Copa 2026 Analytics",
     page_icon="⚽",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",  # expands on desktop, collapses on mobile
 )
 
 from app.components.style import inject_global_css  # noqa: E402

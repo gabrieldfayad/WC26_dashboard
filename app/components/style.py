@@ -116,68 +116,210 @@ def team_label(team_name: str | None) -> str:
 
 
 def inject_global_css() -> None:
-    """Inject the dashboard's shared CSS (cards, badges, headers). Call once per page."""
+    """Inject the dashboard's shared design system (colors, cards, responsive rules).
+
+    Call once per page. Defines a small set of CSS variables (green/gold World
+    Cup identity) and component styles, plus mobile media queries that make
+    Streamlit's normally-fixed column rows wrap and stack on narrow screens.
+    """
     st.markdown(
         """
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
-        html, body, [class*="css"] { font-family: 'Inter', system-ui, sans-serif; }
-
-        /* KPI hero cards */
-        .stat-card {
-            background: linear-gradient(155deg, #163a28 0%, #0e2419 100%);
-            border: 1px solid rgba(212,175,55,0.25);
-            border-left: 4px solid #D4AF37;
-            border-radius: 14px;
-            padding: 18px 20px;
-            height: 100%;
+        :root {
+            --pitch-0: #0a1f16;   /* deepest background */
+            --pitch-1: #10281c;   /* card surface */
+            --pitch-2: #16382650; /* subtle fill */
+            --line: rgba(212,175,55,0.18);
+            --line-strong: rgba(212,175,55,0.45);
+            --gold: #E7C24A;
+            --gold-deep: #C99A2E;
+            --ink: #F5F1E6;
+            --ink-soft: #b9d0c0;
+            --ink-mut: #7e9b89;
+            --win: #29c08a;
+            --loss: #ec6a6a;
+            --draw: #cbb56b;
+            --radius: 16px;
+            --shadow: 0 6px 20px rgba(0,0,0,0.28);
         }
-        .stat-card .stat-icon { font-size: 1.6rem; line-height: 1; margin-bottom: 6px; }
+
+        html, body, [class*="css"], .stApp, button, input, select, textarea {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        /* Ambient World-Cup gradient behind everything */
+        .stApp {
+            background:
+                radial-gradient(1200px 600px at 15% -5%, #17462e33 0%, transparent 55%),
+                radial-gradient(1000px 500px at 100% 0%, #2a220b40 0%, transparent 50%),
+                var(--pitch-0);
+        }
+
+        /* Tighten Streamlit's default top padding, keep breathing room */
+        .block-container { padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1200px; }
+
+        /* Headings */
+        h1, .stMarkdown h1 {
+            font-weight: 900; letter-spacing: -0.02em;
+            font-size: clamp(1.5rem, 4.5vw, 2.3rem);
+        }
+        h2, h3 { font-weight: 800; letter-spacing: -0.01em; }
+
+        /* ---- KPI stat cards ---- */
+        .stat-card {
+            position: relative;
+            background: linear-gradient(160deg, #17402b 0%, #0e2418 100%);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: clamp(14px, 2.5vw, 20px);
+            height: 100%;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: transform .15s ease, border-color .15s ease;
+        }
+        .stat-card::before {
+            content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+            background: linear-gradient(var(--gold), var(--gold-deep));
+        }
+        .stat-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+        .stat-card .stat-icon { font-size: clamp(1.3rem, 3vw, 1.7rem); line-height: 1; }
         .stat-card .stat-value {
-            font-size: 2.1rem; font-weight: 800; color: #F5F1E6; line-height: 1.15;
+            font-size: clamp(1.5rem, 5vw, 2.2rem); font-weight: 900; color: var(--ink);
+            line-height: 1.1; margin-top: 6px; letter-spacing: -0.02em;
         }
         .stat-card .stat-label {
-            font-size: 0.82rem; color: #a9c9b3; text-transform: uppercase;
-            letter-spacing: 0.05em; margin-top: 4px;
+            font-size: clamp(0.68rem, 1.8vw, 0.8rem); color: var(--ink-soft);
+            text-transform: uppercase; letter-spacing: 0.06em; margin-top: 4px; font-weight: 600;
         }
 
-        /* Section headers with a gold rule */
+        /* ---- Section headers ---- */
         .section-title {
-            font-weight: 800; font-size: 1.3rem; color: #F5F1E6;
-            border-bottom: 2px solid #D4AF37; padding-bottom: 6px; margin: 0.4rem 0 1rem 0;
+            font-weight: 800; font-size: clamp(1.05rem, 3vw, 1.3rem); color: var(--ink);
+            display: flex; align-items: center; gap: 8px;
+            margin: 0.6rem 0 0.9rem 0; padding-bottom: 8px;
+            border-bottom: 2px solid var(--line-strong);
         }
 
-        /* Result badges (win/draw/loss) */
-        .badge { display: inline-block; padding: 2px 10px; border-radius: 999px;
-                 font-size: 0.78rem; font-weight: 700; color: #0B1F17; }
-        .badge-win { background: #1baf7a; }
-        .badge-draw { background: #c3c2b7; }
-        .badge-loss { background: #e66767; }
+        /* ---- Result badges ---- */
+        .badge { display: inline-block; padding: 2px 11px; border-radius: 999px;
+                 font-size: 0.74rem; font-weight: 800; color: #06130d; letter-spacing: .02em; }
+        .badge-win { background: var(--win); }
+        .badge-draw { background: var(--draw); }
+        .badge-loss { background: var(--loss); color: #fff; }
 
-        /* Match strip (results timeline) */
+        /* ---- Match strip (results timeline) ---- */
         .match-row {
             display: flex; align-items: center; justify-content: space-between;
-            background: #123524; border: 1px solid rgba(212,175,55,0.15);
-            border-radius: 10px; padding: 10px 16px; margin-bottom: 8px;
+            gap: 12px; background: linear-gradient(160deg, #14372450, #0e241850);
+            border: 1px solid var(--line); border-radius: 12px;
+            padding: 10px 16px; margin-bottom: 8px;
         }
-        .match-row .teams { font-weight: 600; color: #F5F1E6; }
-        .match-row .score { font-weight: 800; color: #D4AF37; font-size: 1.05rem; }
-        .match-row .meta { color: #a9c9b3; font-size: 0.78rem; }
+        .match-row .teams { font-weight: 600; color: var(--ink); }
+        .match-row .score { font-weight: 900; color: var(--gold); font-size: 1.1rem; }
+        .match-row .meta { color: var(--ink-mut); font-size: 0.76rem; }
 
-        /* Bracket */
+        /* ---- Bracket ---- */
         .bracket-round-title {
-            text-align: center; color: #D4AF37; font-weight: 700;
-            font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
-            margin-bottom: 6px;
+            text-align: center; color: var(--gold); font-weight: 800;
+            font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
+            margin: 0 0 8px 0; padding: 4px 0; border-bottom: 1px solid var(--line);
         }
         .bracket-match {
-            background: #123524; border: 1px solid rgba(212,175,55,0.2);
-            border-radius: 8px; padding: 6px 10px; margin-bottom: 10px; font-size: 0.85rem;
+            background: linear-gradient(160deg, #15382550, #0e241850);
+            border: 1px solid var(--line); border-radius: 10px;
+            padding: 7px 11px; margin-bottom: 10px; font-size: 0.85rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.18);
         }
-        .bracket-match .team { display: flex; justify-content: space-between; color: #F5F1E6; }
-        .bracket-match .team.winner { color: #D4AF37; font-weight: 700; }
+        .bracket-match .team {
+            display: flex; justify-content: space-between; gap: 8px; color: var(--ink-soft);
+            padding: 1px 0;
+        }
+        .bracket-match .team.winner { color: var(--gold); font-weight: 800; }
+
+        /* ---- Hero header ---- */
+        .hero {
+            position: relative; border-radius: 20px; overflow: hidden;
+            padding: clamp(20px, 4vw, 34px) clamp(18px, 4vw, 34px);
+            background:
+                radial-gradient(600px 240px at 88% -20%, #E7C24A22 0%, transparent 60%),
+                linear-gradient(150deg, #17472e 0%, #0c2016 100%);
+            border: 1px solid var(--line-strong);
+            box-shadow: var(--shadow); margin-bottom: 1.4rem;
+        }
+        .hero h1 { margin: 0; color: var(--ink); }
+        .hero .hero-sub { color: var(--ink-soft); margin-top: 6px; font-size: clamp(.85rem, 2.4vw, 1rem); }
+        .hero .hero-pill {
+            display: inline-flex; align-items: center; gap: 6px; margin-top: 14px;
+            background: #0a1f1699; border: 1px solid var(--line-strong); color: var(--gold);
+            font-weight: 700; font-size: 0.78rem; padding: 5px 12px; border-radius: 999px;
+        }
+
+        /* ---- Streamlit buttons (used by bracket picks) ---- */
+        .stButton > button {
+            border-radius: 10px; border: 1px solid var(--line);
+            background: linear-gradient(160deg, #16382550, #0e241850);
+            color: var(--ink-soft); font-weight: 600; transition: all .12s ease;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+        .stButton > button:hover { border-color: var(--line-strong); color: var(--ink); }
+        .stButton > button[kind="primary"] {
+            background: linear-gradient(160deg, var(--gold), var(--gold-deep));
+            color: #0a1f16; border-color: var(--gold); font-weight: 800;
+        }
+
+        /* ---- Sidebar polish ---- */
+        [data-testid="stSidebar"] {
+            background: linear-gradient(180deg, #0e2418 0%, #0a1f16 100%);
+            border-right: 1px solid var(--line);
+        }
+
+        /* ---- Tables ---- */
+        [data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
+
+        /* =====================================================================
+           RESPONSIVE — Streamlit column rows are fixed by default; make them
+           wrap so KPI/standings/chart rows stack instead of squishing on phones.
+           ===================================================================== */
+        @media (max-width: 900px) {
+            .block-container { padding-left: 1rem; padding-right: 1rem; padding-top: 1.4rem; }
+            [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; gap: 0.6rem !important; }
+            /* two-up layout on tablets/phones */
+            [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+                flex: 1 1 calc(50% - 0.6rem) !important;
+                min-width: calc(50% - 0.6rem) !important;
+            }
+        }
+        @media (max-width: 560px) {
+            /* single column on small phones for stat cards & standings */
+            [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+                flex: 1 1 100% !important; min-width: 100% !important;
+            }
+            .match-row { flex-wrap: wrap; }
+        }
         </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def hero_header(title: str, subtitle: str, pill: str | None = None) -> None:
+    """Render a branded hero banner at the top of a page.
+
+    Args:
+        title: Main heading text (may include an emoji).
+        subtitle: One-line supporting text under the title.
+        pill: Optional small status pill (e.g. a live-data note).
+    """
+    pill_html = f'<div class="hero-pill">{pill}</div>' if pill else ""
+    st.markdown(
+        f"""
+        <div class="hero">
+            <h1>{title}</h1>
+            <div class="hero-sub">{subtitle}</div>
+            {pill_html}
+        </div>
         """,
         unsafe_allow_html=True,
     )

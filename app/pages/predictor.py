@@ -16,18 +16,18 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from app.components.data import build_matchup_features, load_model, load_team_features
-from app.components.style import flag_emoji, section_title, team_label
+from app.components.style import flag_emoji, hero_header, section_title, team_label
 
-_SURFACE = "#123524"
+_SURFACE = "#10281c"
 _INK = "#F5F1E6"
-_TEAM1_COLOR = "#c98500"
+_TEAM1_COLOR = "#E7C24A"
 _TEAM2_COLOR = "#3987e5"
-_DRAW_COLOR = "#898781"
+_DRAW_COLOR = "#7e9b89"
 
-st.title("🔮 Preditor de Resultados")
-st.caption(
-    "Modelo treinado em dados históricos de edições da Copa do Mundo. "
-    "Use com curiosidade, não com apostas."
+hero_header(
+    "🔮 Preditor de Resultados",
+    "Escolha duas seleções e veja as probabilidades do modelo — com a explicação por trás.",
+    pill="⚠️ Para curiosidade, não para apostas",
 )
 
 model_bundle = load_model()
@@ -148,6 +148,6 @@ if simulate:
 
 st.divider()
 st.caption(
-    "⚠️ Modelo treinado em dados históricos de 22 edições da Copa. "
+    "⚠️ Modelo treinado em partidas históricas reais da Copa do Mundo (1938–2022). "
     "Use com curiosidade, não com apostas."
 )
