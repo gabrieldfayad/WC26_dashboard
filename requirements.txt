@@ -6,7 +6,6 @@ streamlit>=1.37
 scikit-learn>=1.5
 xgboost>=2.1
 shap>=0.46
-matplotlib>=3.9
 optuna>=3.6
 joblib>=1.4
 kaggle>=1.6

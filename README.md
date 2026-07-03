@@ -24,15 +24,19 @@ empate e derrota em qualquer confronto.
 
 ## Funcionalidades
 
-- **Visão Geral** — KPIs do torneio, artilharia, xG vs. gols reais, gols por
-  faixa de minuto e classificação por grupo, tudo atualizado a partir dos
-  dados brutos.
-- **Análise por Seleção** — radar de desempenho (ataque, defesa, posse, xG,
-  eficiência, fair play), linha do tempo de resultados e estatísticas de
-  jogadores.
-- **Preditor** — escolha duas seleções, simule o confronto e veja as
-  probabilidades de resultado com explicação via SHAP (quais fatores mais
-  pesaram na previsão).
+Interface responsiva (mobile-first), com identidade visual temática da Copa
+(verde-gramado + dourado) e bandeiras reais das seleções.
+
+- **Visão Geral** — KPIs do torneio, artilharia, gols por faixa de minuto,
+  classificação por grupo e um **chaveamento do mata-mata interativo** (clique
+  no vencedor de cada jogo e a chave avança sozinha até o campeão).
+- **Calendário** — todos os jogos da Copa em cards com bandeiras, placares e
+  próximas partidas, com filtro por seleção e por status (disputados/próximos).
+- **Análise por Seleção** — radar de desempenho, linha do tempo de resultados
+  e estatísticas de jogadores.
+- **Preditor** — escolha duas seleções e veja as chances de forma visual
+  (barra de probabilidade + cards de vitória/empate/derrota) e uma comparação
+  direta e legível dos fatores que mais pesam (forma, gols marcados/sofridos).
 
 ## Fonte dos dados
 

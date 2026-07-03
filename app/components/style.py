@@ -115,6 +115,63 @@ def team_label(team_name: str | None) -> str:
     return f"{flag_emoji(team_name)} {team_name}"
 
 
+# flagcdn.com serves real flag images by code; the home nations need the
+# special GB subdivision codes rather than an ISO country code.
+_FLAGCDN_OVERRIDE: dict[str, str] = {
+    "England": "gb-eng",
+    "Scotland": "gb-sct",
+    "Wales": "gb-wls",
+}
+
+
+def collapse_html(html: str) -> str:
+    """Strip per-line indentation from an HTML string so ``st.markdown`` renders it.
+
+    Streamlit's Markdown parser treats lines indented 4+ spaces as a code
+    block, which makes indented multi-line HTML show up as literal text. This
+    flattens the string to a single line so any dynamically-built HTML renders.
+
+    Args:
+        html: Multi-line HTML string.
+
+    Returns:
+        The same HTML with newlines and leading whitespace removed.
+    """
+    return "".join(line.strip() for line in html.splitlines())
+
+
+def flag_img(team_name: str | None, width: int = 44) -> str:
+    """Return an ``<img>`` tag with the team's real flag (from flagcdn.com).
+
+    Nicer than the emoji flag for larger, image-forward layouts (match cards,
+    calendar, predictor matchup). Falls back to the emoji wrapped in a span
+    when the team has no known country code.
+
+    Args:
+        team_name: Team/country name.
+        width: Rendered width in px (height scales to keep the ratio).
+
+    Returns:
+        An HTML string safe to drop into an ``st.markdown(..., unsafe_allow_html=True)``.
+    """
+    if not team_name:
+        return f'<span style="font-size:{width}px;line-height:1;">🏳️</span>'
+
+    code = _FLAGCDN_OVERRIDE.get(team_name)
+    if code is None:
+        iso = _ISO_CODES.get(team_name)
+        code = iso.lower() if iso else None
+    if code is None:
+        return f'<span style="font-size:{int(width * 0.7)}px;line-height:1;">{flag_emoji(team_name)}</span>'
+
+    return (
+        f'<img src="https://flagcdn.com/w160/{code}.png" width="{width}" '
+        f'style="height:auto;border-radius:4px;vertical-align:middle;'
+        f'box-shadow:0 1px 4px rgba(0,0,0,.45);" alt="{team_name}" '
+        f'loading="lazy" />'
+    )
+
+
 def inject_global_css() -> None:
     """Inject the dashboard's shared design system (colors, cards, responsive rules).
 

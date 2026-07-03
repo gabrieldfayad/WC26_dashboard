@@ -45,6 +45,7 @@ with st.sidebar:
 
 pages = [
     st.Page("pages/overview.py", title="Visão Geral", icon="🏠", default=True),
+    st.Page("pages/calendar.py", title="Calendário", icon="📅"),
     st.Page("pages/team_analysis.py", title="Análise por Seleção", icon="🌎"),
     st.Page("pages/predictor.py", title="Preditor", icon="🔮"),
 ]
